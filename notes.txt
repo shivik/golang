@@ -1,0 +1,183 @@
+Name
+Experience
+Primary Skillset
+Experience in Golang
+
+Afrin Katageri1, Akshay Kotagal, AkshayKumar Vijapur, Ashwin Arvind kulkarni, Bharath Sakthivel, Madhu Kothapally, Manu S V, Mayank Madhukar16, Namrata Kumari, Prateek Khushalani, Priyanka Kour, Rajesh Pirati, Rajneesh Semwal1, Rishikesh Jha1, Rudrasish Pradhan, SenthilVelavan Ponnusamy, Shelesh Kumar, Sravan K Lakkimsetti, Swaraj Bhusan Dutta, Thirumalai Dhamodharan
+
+C
+C++
+Ruby - 1995
+Java - 1995
+.NET - 1999
+Node.js - 2009
+
+Golang - 2010
+    Easy to use
+    Compatible 
+    Easy to learn
+    Execution time
+    Memory Efficient
+    More features when compared to other languages
+    Platform independent
+    third party modules
+
+
+    Simplicity
+        25 keywords
+            No classes, while, exceptions, try catch
+
+    More close to the hardware
+        Better performance
+    
+    Fast compiler
+
+    Built for concurrency
+        Language features for concurrency
+            go, range, select, data type - chan
+        Builtin Scheduler in the runtime
+        Does not have 'exceptions, throw, try catch'
+
+    Ways of solving concurrency problems
+        Multithreading
+            Resource heavy feature
+                4 MB for each thread
+            Adds other complexities
+                Data has to be threadsafe
+                Handle race conditions
+                Avoid dead locks
+                
+        Single thread
+            Resource Efficient
+            Difficult to accommodate long running cpu intensive tasks
+
+        Goroutines
+            Thread like infrastructure
+            Multiple goroutines are executed in a single thread
+            Scheduler is builtin in the runtime
+            Resource Efficient
+                2 KB for each goroutine
+
+    
+Data types in Go
+    bool
+    string
+
+    int
+    int8
+    int16
+    int32
+    int64
+
+    uint
+    uint8
+    uint16
+    uint32
+    uint64
+
+    float32
+    float64
+
+    complex64 (real float32 imaginary float32)
+    complex128 (real float64 imaginary float64)
+    
+    byte alias for uint8
+    rune alias for int32
+
+Higher Order Functions
+    Assign functions to variables
+    Pass a function as an argument to another function
+    Return a function as a return value from another function
+        (to create a closure)
+    Variadic functions (demo pending)
+
+Collections Types
+    Array
+        Fixed Size
+    Slice
+        Varyiing size
+        uses an array internally
+
+    Map
+
+    collection supporting construct
+        range
+
+
+Assignment:
+    How to accept data from the user in the console
+
+
+Build an interactive calculator
+    Accept the no1 & n2
+    Display the menu of operators
+    Accept the operator 
+    Perform the selected operation on no1 & no2 and print the result
+    
+
+"Composition Over Inheritance"
+
+Before 1.13
+GOROOT
+    go binaries
+
+GOPATH
+    bin
+    pkg
+    src
+        github.com
+            tkmagesh
+                App1
+                App2
+
+go modules
+    physical
+        folders
+    logical
+        packages
+
+go mod init calculator-app
+
+Pure Function
+    If the invocation of the function can be replaced by the result of the function without affecting the final outcome
+
+Dont share memory for communication
+    Instead communicate by sharing memory
+
+defer
+    defer the execution of a function after the current function execution is completed
+
+panic & recover
+
+'recover' can be used ONLY in a deferred function
+
+go HTTP Web Frameworks:
+    https://github.com/mingrammer/go-web-framework-stars
+
+Limitations of HTTP/1.1
+    - text based
+    - opens a connection for every request
+    - request / response ONLY
+
+SPDY (OR) HTTP/2
+    Allows Bidirectional communication between the client and the server
+    HTML5 supporting standards
+        Server Sent Events
+        Web Sockets
+
+gRPC
+    protobuff
+        less number of bytes when compared to JSON
+
+    uses HTTP/2
+        Req / Res
+        Server Streaming
+        Client Streaming
+        Both Server & Client Streaming
+
+Installing dependencies
+go get -u google.com.golang.org/grpc
+go get -u github.com/golang/protobuf/protoc-gen-go
+
+protoc greet/greetpb/greet.proto --go_out=plugins=grpc:.
+
